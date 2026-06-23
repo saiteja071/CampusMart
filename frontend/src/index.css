@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-page: #0f1621;
+  --bg-card: #1a2332;
+  --bg-navbar: #1a2332;
+  --bg-input: #243044;
+  --color-primary: #4f9cf9;
+  --color-text: #ffffff;
+  --color-text-secondary: #8899aa;
+  --color-border: #2a3a4a;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--color-text);
+  background-color: var(--bg-page);
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  border-top-color: var(--color-primary);
+  animation: spin 0.5s linear infinite;
+  display: inline-block;
+}
+
+.spinBox{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.spinner.small {
+  width: 18px;
+  height: 18px;
+  border-width: 2px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  text-align: center;
+  padding: 40px;
+  color: var(--color-text-secondary);
+  font-size: 1.1rem;
+}
+
+.protected-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}

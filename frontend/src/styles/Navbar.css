@@ -1,0 +1,42 @@
+.navbar-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  padding: 0 24px;
+  background-color: var(--bg-navbar);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar-logo-icon {
+  color: var(--color-primary);
+  font-size: 30px;
+}
+
+.navbar-logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-bell-btn {
+  color: var(--color-text-secondary) !important;
+  transition: color 0.2s ease !important;
+}
+
+.navbar-bell-btn:hover {
+  color: var(--color-primary) !important;
+}

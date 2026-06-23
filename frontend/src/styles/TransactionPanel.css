@@ -1,0 +1,161 @@
+.transaction-panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 32px;
+  box-shadow: var(--shadow);
+}
+
+.panel-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 12px;
+}
+
+.no-requests-text {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.panel-alert {
+  margin-bottom: 20px;
+}
+
+.buyer-info-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--bg-input);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.buyer-info-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.buyer-detail-line {
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.buyer-detail-line strong {
+  color: var(--color-text-secondary);
+}
+
+.buyer-contact-box {
+  border-top: 1px solid var(--color-border);
+  margin-top: 12px;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-box-heading {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-icon {
+  color: var(--color-primary);
+  font-size: 1.2rem !important;
+}
+
+.contact-link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.panel-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.action-btn {
+  flex: 1;
+}
+
+.status-sold-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  background-color: rgba(46, 125, 50, 0.1);
+  border: 1px solid rgba(46, 125, 50, 0.2);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.status-sold-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.seller-review-container {
+  display: flex;
+  align-items: center;
+}
+
+.review-submitted-badge {
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  background-color: var(--bg-input);
+  border: 1px solid var(--color-border);
+  padding: 6px 16px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.sold-icon {
+  font-size: 1.8rem !important;
+}
+
+.sold-text {
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.buyer-profile-link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.buyer-profile-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}

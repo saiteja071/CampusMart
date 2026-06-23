@@ -1,0 +1,185 @@
+.edit-listing-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  min-height: calc(100vh - 70px);
+}
+
+.edit-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.back-button {
+  align-self: flex-start;
+}
+
+.edit-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.edit-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.edit-row {
+  width: 100%;
+}
+
+.edit-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.edit-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.alert {
+  margin-bottom: 24px;
+}
+
+.alertBox{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 10rem;
+  align-items: center;
+}
+
+.page-spinner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.image-edit-block {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+  background-color: #0c1017;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.image-preview-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.image-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.edit-image-preview {
+  width: 100%;
+  max-width: 320px;
+  height: 213px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+
+.edit-upload-box {
+  width: 100%;
+  max-width: 320px;
+}
+
+.edit-upload-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--color-border);
+  background-color: var(--bg-input);
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  text-align: center;
+}
+
+.edit-upload-dropzone:hover {
+  border-color: var(--color-primary);
+  background-color: rgba(79, 156, 249, 0.04);
+}
+
+.edit-upload-dropzone .upload-icon {
+  font-size: 2rem !important;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.edit-upload-dropzone .upload-text {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 2px;
+}
+
+.edit-upload-dropzone .upload-subtext {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.save-button {
+  min-width: 160px;
+}
+
+@media (max-width: 600px) {
+  .edit-grid-3 {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .edit-card {
+    padding: 20px;
+  }
+
+  .edit-image-preview {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 3/2;
+  }
+
+  .edit-upload-box {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,287 @@
+.my-requests-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  min-height: calc(100vh - 70px);
+}
+
+.my-requests-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 20px;
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.back-btn {
+  align-self: flex-start;
+  margin-bottom: 4px;
+}
+
+.my-requests-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.my-requests-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+}
+
+.alert {
+  margin-bottom: 24px;
+}
+
+.my-empty-state {
+  text-align: center;
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 60px 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.my-empty-state h2 {
+  font-size: 1.5rem;
+  color: var(--color-text);
+}
+
+.my-empty-state p {
+  color: var(--color-text-secondary);
+  max-width: 450px;
+  line-height: 1.6;
+}
+
+.my-requests-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.my-request-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.my-request-row {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  gap: 20px;
+  transition: background-color 0.2s ease;
+}
+
+.my-request-row:hover {
+  background-color: rgba(26, 35, 50, 0.7);
+  border: 1px solid var(--color-border);
+}
+
+.row-image-wrapper {
+  width: 90px;
+  height: 60px;
+  background-color: #0c1017;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.row-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.row-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-grow: 1;
+}
+
+.info-badge-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.info-category {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  background-color: rgba(79, 156, 249, 0.08);
+  padding: 2px 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(79, 156, 249, 0.15);
+}
+
+.status-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.pill-listed,
+.pill-available {
+  background-color: rgba(46, 125, 50, 0.15);
+  color: #81c784;
+}
+
+.pill-requested {
+  background-color: rgba(79, 156, 249, 0.15);
+  color: var(--color-primary);
+}
+
+.pill-accepted,
+.pill-deal-in-progress {
+  background-color: rgba(230, 81, 0, 0.15);
+  color: #ffb74d;
+}
+
+.pill-sold {
+  background-color: rgba(198, 40, 40, 0.15);
+  color: #e57373;
+}
+
+.row-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.row-price {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.seller-reveal-box {
+  background-color: rgba(46, 125, 50, 0.05);
+  border-top: 1px solid var(--color-border);
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reveal-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #81c784;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.seller-profile-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.seller-profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.seller-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.seller-subtext {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+.seller-contact-details-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: var(--bg-input);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-icon {
+  color: var(--color-primary);
+  font-size: 1.15rem !important;
+}
+
+.contact-link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .my-request-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .row-image-wrapper {
+    width: 100%;
+    height: 120px;
+  }
+
+  .row-actions {
+    width: 100%;
+  }
+
+  .row-actions a {
+    width: 100%;
+  }
+
+  .seller-contact-details-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

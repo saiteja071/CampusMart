@@ -1,0 +1,114 @@
+.review-card-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.review-card-item:hover {
+  border-color: rgba(79, 156, 249, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.review-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reviewer-avatar {
+  width: 38px !important;
+  height: 38px !important;
+  font-size: 1rem !important;
+  background-color: var(--bg-input) !important;
+  color: var(--color-primary) !important;
+  border: 1px solid var(--color-border);
+}
+
+.reviewer-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.reviewer-name {
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.reviewer-meta {
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}
+
+.review-rating-stars {
+  display: flex;
+  gap: 3px;
+}
+
+.review-card-star {
+  font-size: 1.1rem;
+  color: #38465c;
+}
+
+.review-card-star.filled {
+  color: #ffb400;
+}
+
+.review-card-comment {
+  background-color: var(--bg-input);
+  border-radius: 6px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--color-primary);
+}
+
+.comment-text {
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.review-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+.review-role-badge {
+  background-color: var(--bg-input);
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.reviewer-profile-link {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.reviewer-profile-link:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}

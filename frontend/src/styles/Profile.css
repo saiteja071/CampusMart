@@ -1,0 +1,162 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 16px;
+  min-height: calc(100vh - 70px);
+  gap: 24px;
+}
+
+.profile-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 32px;
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.profile-avatar {
+  width: 80px !important;
+  height: 80px !important;
+  font-size: 2rem !important;
+  margin-bottom: 16px;
+}
+
+.profile-name {
+  color: var(--color-text);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.profile-edit-btn-wrapper {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .profile-edit-btn-wrapper {
+    position: static;
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.profile-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+.profile-detail-label {
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.profile-detail-value {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.profile-divider {
+  border: 0;
+  border-top: 1px solid var(--color-border);
+  margin: 24px 0;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: space-around;
+  background-color: var(--bg-input);
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 24px;
+}
+
+.profile-stat-box {
+  text-align: center;
+}
+
+.profile-stat-number {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.profile-stat-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-top: 4px;
+}
+
+.profile-trust-score-header {
+  margin-top: 4px;
+}
+
+.trust-score-header-text {
+  font-size: 0.95rem;
+  color: #ffb400;
+  font-weight: 600;
+  background-color: var(--bg-input);
+  border: 1px solid var(--color-border);
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.profile-reviews-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 32px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.reviews-section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 12px;
+}
+
+.no-reviews-text {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  font-style: italic;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.profile-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

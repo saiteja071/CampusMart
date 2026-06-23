@@ -75,6 +75,8 @@ CLOUDINARY_API_KEY=
 CLOUDINARY_API_SECRET=
 EMAIL_USER=
 EMAIL_PASS=
+CLIENT_URL= # Deployed frontend URL (for CORS)
+
 ```
 
 Start the server:

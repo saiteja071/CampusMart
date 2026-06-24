@@ -25,7 +25,6 @@ The application is built using the MERN stack, with real-time chat using Socket.
 * **Requested**: Multiple buyers can request the item
 * **Accepted**: Seller selects one buyer, and the item is locked
 * **Sold**: Transaction is completed
-* If all requests are declined or cancelled, the item becomes available again
 
 ---
 
@@ -75,7 +74,7 @@ CLOUDINARY_API_KEY=
 CLOUDINARY_API_SECRET=
 EMAIL_USER=
 EMAIL_PASS=
-CLIENT_URL= # Deployed frontend URL (for CORS)
+CLIENT_URL= # deployed frontend url
 
 ```
 
@@ -97,8 +96,8 @@ npm install
 Create a `.env` file inside `frontend/`:
 
 ```env
-VITE_API_URL=http://localhost:5000/api
-VITE_SOCKET_URL=http://localhost:5000
+VITE_API_URL= #deployed backend url/api
+VITE_SOCKET_URL= #deployed backend url
 ```
 
 Start the development server:
@@ -119,7 +118,3 @@ npm run build
 This generates the production-ready files in the `dist/` folder.
 
 ---
-
-## Notes
-
-This project was built as part of learning full-stack development and addressing a real campus use case. Sensitive data is managed through environment variables and is not included in version control.

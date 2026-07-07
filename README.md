@@ -34,7 +34,7 @@ The application is built using the MERN stack, with real-time chat using Socket.
 
 * React (Vite)
 * Material UI
-* Custom CSS
+* CSS
 
 **Backend**
 
@@ -105,16 +105,4 @@ Start the development server:
 ```bash
 npm run dev
 ```
-
----
-
-## Production Build
-
-```bash
-cd frontend
-npm run build
-```
-
-This generates the production-ready files in the `dist/` folder.
-
 ---
